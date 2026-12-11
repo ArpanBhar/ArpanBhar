@@ -1,4 +1,4 @@
-![Arpan Bhar · Backend and AI systems](./assets/profile-header.gif)
+![Arpan Bhar · Backend and AI systems](./profile-header.gif)
 
 I’m an Information Technology student at MIT Manipal. I’m interested in how backend systems behave under load and what it takes to train and run models from scratch.
 
